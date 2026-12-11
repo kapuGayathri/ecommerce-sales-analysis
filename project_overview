@@ -1,0 +1,27 @@
+# E-Commerce Sales Analysis – Project Overview
+
+## 1. Introduction
+The E-Commerce Sales Analysis project focuses on analysing online retail transaction data to understand business performance, sales trends, product performance, and customer purchasing behaviour.
+
+## 2. Project Objective
+- Analyse overall sales and revenue performance.
+- Identify top-performing products and customers.
+- Understand country-wise sales performance.
+- Analyse monthly and yearly revenue trends.
+- Segment customers based on purchasing behaviour.
+- Build an interactive Power BI dashboard.
+
+## 3. Tools and Technologies
+- Python
+- Pandas
+- NumPy
+- Matplotlib
+- Seaborn
+- MySQL
+- Power BI
+
+## 4. Dataset
+The project uses the Online Retail II dataset, which contains invoice details, product descriptions, quantities, invoice dates, prices, customer IDs, and countries.
+
+## 5. Expected Outcome
+To transform raw transaction data into meaningful business insights and present the findings through SQL analysis, Python visualisations, and an interactive Power BI dashboard.
